@@ -1,1 +1,3 @@
-Welcome to the OpenConext-myconext wiki!
+Content:
+
+[Whitelisting](https://github.com/OpenConext/OpenConext-myconext/wiki/Whitelisting)
