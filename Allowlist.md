@@ -12,6 +12,6 @@ The value of the `allow_location` is a JSON file with all allowed domains. An ex
   "noops.eu"
 ]
 ```
-Users who want to register can only do so if the domain is whitelisted. Note that subdomains are also allowed. If the domain `noops.eu` is allowed then `subdomain.noops.eu` is also allowed.
+Users who want to register can only do so if the domain is allowed. Note that subdomains are also allowed. If the domain `noops.eu` is allowed then `subdomain.noops.eu` is also allowed.
 
 The file is read om startup, so updates require a restart of myconext-server.
