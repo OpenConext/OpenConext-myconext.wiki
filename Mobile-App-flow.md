@@ -11,6 +11,8 @@ sequenceDiagram
     EduIDApp->>EduIDBackend: /me endpoint
     EduIDBackend-->>OIDC: Introspect endpoint
 
+    Note over OIDC: /attribute-manipulation when entityID and institutionGUID differ
+
     OIDC-->>EduIDBackend: /attribute-manipulation
     EduIDBackend-->>EduIDBackend: Create eduID value XYZ for RS myconext.rs (no coin:institution_guid)
 
